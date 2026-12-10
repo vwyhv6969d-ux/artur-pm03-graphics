@@ -1,0 +1,16 @@
+~$*
+*.tmp
+*.bak
+*.log
+*.svg~
+*.autosave
+.env
+.env.*
+*.pem
+*.key
+*token*
+secrets/
+__pycache__/
+Thumbs.db
+.DS_Store
+.export-*/
